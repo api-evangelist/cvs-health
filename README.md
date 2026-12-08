@@ -66,7 +66,7 @@
 
 CVS Health is a Fortune 50 healthcare services and retail pharmacy company. Its core operating units include CVS Pharmacy (retail pharmacy and mail-order), CVS Caremark (pharmacy benefit management / PBM), Aetna (health insurance, Medicare, Medicaid, dental and vision), MinuteClinic (walk-in clinics), Oak Street Health (primary care for Medicare patients), and Signify Health (in-home health evaluations). CVS Health does not currently operate a public developer portal or generally available REST API. Programmatic integrations with CVS Pharmacy, Caremark, and Aetna are typically established through business partnership agreements, EDI / NCPDP pharmacy networks, and HIPAA-aligned interoperability channels (e.g., FHIR endpoints exposed to qualifying healthcare partners under regulatory mandates such as the CMS Interoperability Rule). Developer-facing artifacts in this index are limited to public marketing, corporate, and digital health references.
 
-**Areas:** Aetna · Caremark · CVS Pharmacy · Digital Health · FHIR · Health Insurance · Healthcare · HIPAA · Interoperability · Medicare · MinuteClinic · Oak Street Health
+**Areas:** Aetna · Caremark · CVS Pharmacy · Digital Health · FHIR · Health Insurance · Healthcare · HIPAA · Interoperability · Medicare · Minute Clinic · Oak Street Health
 
 ## CVS Health on APIs.io
 
@@ -84,47 +84,46 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cvs Health Domain Security](https://apis.io/security/cvs-health/cvs-health-domain-security/)
+- [CVS Health Domain Security](https://apis.io/security/cvs-health/cvs-health-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Cvs Health Plans Pricing](https://apis.io/plans/cvs-health/cvs-health-plans-pricing/)
+- [CVS Health Plans Pricing](https://apis.io/plans/cvs-health/cvs-health-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Cvs Health Rate Limits](https://apis.io/rate-limits/cvs-health/cvs-health-rate-limits/)
+- [CVS Health Rate Limits](https://apis.io/rate-limits/cvs-health/cvs-health-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Cvs Health Finops](https://apis.io/finops/cvs-health/cvs-health-finops/)
+- [CVS Health Finops](https://apis.io/finops/cvs-health/cvs-health-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.cvshealth.com/)
-- [Terms of service](https://www.cvshealth.com/legal/terms-of-use.html)
-- [Privacy policy](https://www.cvshealth.com/legal/privacy-policy.html)
+- [Documentation](https://developer.cvshealth.com/)
 - [GitHub](https://github.com/cvs-health)
 
 ## API Evangelist rating
 
-**Kin Score 6.8** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 6.9** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.0 |
+| Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
 **Agent readiness 0.6** — human-only
 
@@ -149,8 +148,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 4.7** — Health
+**Regulatory alignment 0.0** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cvs-health/](https://apis.io/providers/cvs-health/).
 
