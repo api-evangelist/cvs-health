@@ -72,13 +72,20 @@ CVS Health is a Fortune 50 healthcare services and retail pharmacy company. Its 
 
 Everything profiled for CVS Health is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cvs-health/](https://apis.io/providers/cvs-health/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [CVS Health Partner Integrations](https://apis.io/apis/cvs-health/partner-integrations/) — CVS Health does not publish a unified public REST API or developer portal. Pharmacy, PBM, and Aetna integrations are conducted via contracted partner…
+- [CVS Health API](https://apis.io/apis/cvs-health/cvs-health-api/) — CVS Health API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CVS Health API Rules](https://apis.io/rules/cvs-health/cvs-health-rules/)
 
 #### Security (1)
 
@@ -110,6 +117,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.cvshealth.com/)
 - [Documentation](https://developer.cvshealth.com/)
+- [Terms of service](https://www.cvshealth.com/terms-of-use.html)
+- [Privacy policy](https://www.cvshealth.com/privacy-center.html)
 - [GitHub](https://github.com/cvs-health)
 
 ## API Evangelist rating
